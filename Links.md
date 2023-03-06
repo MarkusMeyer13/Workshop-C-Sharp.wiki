@@ -1,6 +1,4 @@
-# Links
-
-## Microsoft Learn
+# Microsoft Learn
 
 
 Write your first code using C# (Get started with C#, Part 1)  
